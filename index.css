@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+.navbar {
+    background-color: white;
+    margin: 25px 50px;
+    padding: 15px 60px;
+}
+.ntotal {
+    display: flex;
+    align-items: center;
+}
+.libib {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.libib span {
+    font-size: 2.6rem;
+    font-weight: 100;
+    margin-left: 80px;
+}
+.links {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+.links:active {
+    color: black;
+}
+.links:hover {
+    color: black;
+    border-radius: 5px;
+    background-color: ;
+}
+.price {
+    margin-left: 400px;
+}
+.links a {
+    text-decoration: none;
+    color: #1a2b2f;
+    font-size: 16px;
+}
+.login,.start {
+    background-color: #0b2c33;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.login:hover,.start:hover {
+    background-color: white;
+    color: black;
+    border: 1.5px solid black;
+}
+/* Information */
+.sec2 {
+    text-align: center;
+    margin-top: 80px;
+}
+.sec2 h1 {
+    font-size: 60px;
+    font-weight: 800;
+}
+.sec2 span,
+p {
+    margin-top: 20px;
+    font-size: 30px;
+    font-weight: 100;
+}
+.sec2 button,.compare {
+    margin: 25px 0px;
+    background-color: #0096B5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 40px;
+    font-size: 25px;
+}
+.sec2 button:hover,.compare:hover {
+    background-color: #1abedf;
+}
+.sec3 {
+    background-color: #eaf3f4;
+    padding: 80px 0;
+}
+.video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.video video {
+    width: 60%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.text h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+.text p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #333;
+}
+.sec4,.sec5,.sec6 {
+    margin: 50px 0;
+}
+.portion1,.portion2,.portion3,.portion4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.para {
+    width: 50%;
+    line-height: 50px;
+    margin-left: 120px;
+}
+.para h1 {
+    font-weight: 900;
+    line-height: 50px;
+}
+.para p,.para2 p{
+    font-weight: 100;
+    margin-top: 40px;
+}
+.vd {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+.vd video {
+    width: 90%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    margin-right: 120px;
+}
+.portion2,.image1 {
+    display: flex;
+    justify-content: end;
+}
+.para1,.para3,.para5 {
+    width: 50%;
+    line-height: 50px;
+    margin-right: 70px;
+    margin-left: 30px;
+}
+.para1 h1,.para2 h1,.para3 h1,.para4 h1 {
+    font-weight: 900;
+    line-height: 50px;
+    margin-bottom: 30px;
+}
+.para2,.para3{ 
+    margin-left: 100px;
+}
+.image2 {
+    display: flex;
+    margin-left: 25px;
+}
+.image3 {
+    margin-left: 100px;
+}
+.portion5 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(top,  #ffffff 0%,#eaf3f4 100%);
+}
+.para4 {
+    width: 70%;
+    margin-left: 300px;
+}
+.image4 {
+    width: 30%;
+}
+/* Portion6 */
+.heading h1{
+    font-weight: 700;
+    margin-top: 50px;
+}
+.brands {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    column-gap: 10px;
+    align-items: center;
+    justify-items: center;
+    margin: 50px 200px;
+}
+/* Portion 7 */ 
+.sec10 {
+    background-color: #eaf3f4;
+    padding: 80px 120px;
+}
+.portion7 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.image5 {
+    width: 50%;
+    display: flex;
+    justify-content: center; 
+    padding-left: 0;
+}
+.para5 {
+    width: 50%;
+    padding-left: 40px;
+}
+.para5 h1 {
+    font-size: 50px;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+.para5 p {
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 25px;
+}
+.store-buttons button {
+    all: unset; 
+    display: block;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+.store-badge {
+    display: block;
+    width: 270px;
+    height: 80px;
+    text-indent: -9999px;
+}
+#apple-app-store {
+    background: url('https://www.libib.com/img/public/apple-app-store.png') no-repeat center;
+    background-size: contain;
+}
+#google-play-store {
+    background: url('https://www.libib.com/img/public/google-play.png') no-repeat center;
+    background-size: contain;
+}
+#footer{
+    background-color: black;
+    color: white;
+}
